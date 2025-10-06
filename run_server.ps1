@@ -1,0 +1,2 @@
+$env:PYTHONPATH = "C:\Users\Mynul\Downloads\mock-rag-portfolio"
+C:/Users/Mynul/Downloads/mock-rag-portfolio/.venv/Scripts/python.exe -m uvicorn src.app:app --reload --host 127.0.0.1 --port 8000 --log-level info

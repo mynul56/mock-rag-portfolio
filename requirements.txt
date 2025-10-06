@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+scikit-learn
+pytest
+python-dotenv
+requests
+sentencepiece

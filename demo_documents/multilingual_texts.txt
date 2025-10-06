@@ -1,0 +1,6 @@
+# English
+RAG stands for Retrieval-Augmented Generation, which combines a knowledge database with language models.
+# Bangla
+RAG মানে Retrieval-Augmented Generation, যা একটি তথ্যভিত্তি এবং ভাষার মডেলকে একত্রিত করে।
+# French
+RAG signifie Retrieval-Augmented Generation, qui combine une base de connaissances avec des modèles de langage.
